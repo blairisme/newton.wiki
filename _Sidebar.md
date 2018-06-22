@@ -1,8 +1,9 @@
 **[Home](https://github.com/blairisme/newton/wiki)**
 
 **Development**
-* [Development](https://github.com/blairisme/newton/wiki/Development)
-* [Build and CI](https://github.com/blairisme/newton/wiki/Build)
+* [Developing](https://github.com/blairisme/newton/wiki/Development)
+* [Running](https://github.com/blairisme/newton/wiki/Running)
+* [Building and CI](https://github.com/blairisme/newton/wiki/Build)
 
 **Testing**
 * [Unit Testing](https://github.com/blairisme/newton/wiki/Unit-Testing)
