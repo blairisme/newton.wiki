@@ -1,1 +1,2 @@
-Welcome to the Newton wiki! Use the sidebar on the right to learn more about building, running and testing Newton.
+Welcome to the Newton! To read the latest version of our documentation please visit
+[ReadTheDocs](https://newton.readthedocs.io/en/latest/).
